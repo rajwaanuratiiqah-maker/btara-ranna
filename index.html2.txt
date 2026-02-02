@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Btara Vedamurti</title>
+    <style>
+        /* Gaya Minimalis & Clean (Anti-Alay) */
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #fffafb; /* Putih dengan sedikit hint pink sangat tipis */
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            color: #333;
+        }
+
+        .card {
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            max-width: 400px;
+            text-align: center;
+            border-top: 4px solid #e63946; /* Garis merah tegas di atas */
+        }
+
+        h1 {
+            font-size: 1.4rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            color: #222;
+        }
+
+        p {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .last-word {
+            font-weight: bold;
+            color: #ff4d6d; /* Warna pink hanya di sini */
+            font-size: 0.9rem;
+            letter-spacing: 0.5px;
+        }
+
+        .dot {
+            color: #e63946;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Btara Vedamurti</h1>
+        <p>Hai temen sd yang ternyata anak pindahan, aku gatau kenape aku bikin web ini, gabut soalnya, yaudah ya.</p>
+        <div class="last-word">dan terakhir, i love you<span class="dot">.</span></div>
+    </div>
+
+</body>
+</html>
